@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m streamlit run app.py --server.headless true)"
+    ]
+  }
+}
